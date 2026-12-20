@@ -43,7 +43,7 @@ export default async function BlogPostPage({ params }: Props) {
     author: {
       "@type": "Person",
       name: post.author,
-      jobTitle: "Empreiteiro Geral",
+      jobTitle: CONTRACTOR_INFO.jobTitle,
       worksFor: {
         "@type": "HomeAndConstructionBusiness",
         name: CONTRACTOR_INFO.companyName,
@@ -155,13 +155,13 @@ export default async function BlogPostPage({ params }: Props) {
             }}
           >
             <Image
-              src="/icon-192.png"
-              alt="Freitas Renovações — artigo verificado pelo Empreiteiro Jorge Freitas, Aveiro"
+              src="/brand/fundadores/jorge-miguel-freitas.webp"
+              alt="Jorge Miguel Freitas, fundador e diretor da Freitas Renovações, Aveiro"
               width={70}
               height={70}
               quality={75}
               loading="lazy"
-              style={{ width: "70px", height: "70px", borderRadius: "2px", objectFit: "cover", flexShrink: 0 }}
+              style={{ width: "70px", height: "70px", borderRadius: "2px", objectFit: "cover", objectPosition: "center 15%", flexShrink: 0 }}
             />
             <div>
               <div style={{ fontWeight: 800, color: "#0A0A0A", fontSize: "1.0625rem" }}>

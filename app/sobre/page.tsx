@@ -3,10 +3,12 @@ import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import { Shield, Award, Users, Clock, CheckCircle, Phone, ArrowRight, Star, MapPin } from "lucide-react";
 import { CONTRACTOR_INFO } from "@/lib/constants";
+import { foundersJsonLd } from "@/lib/founders";
+import { FoundersSection } from "@/components/founders-section";
 
 export const metadata = pageMetadata({
- title: "Jorge Freitas: Empreiteiro em Aveiro",
- description: "Conheça Jorge Freitas, empreiteiro da Freitas Renovações em Aveiro: alvará IMPIC, mais de 100 obras executadas e acompanhamento presencial.",
+ title: "Fundadores e Empresa: Freitas Renovações Aveiro",
+ description: "Conheça Jorge Miguel Freitas e André Barbosa Queirós, fundadores da Freitas Renovações em Aveiro: alvará IMPIC, mais de 100 obras executadas e acompanhamento presencial.",
  path: "/sobre", image: "/og/sobre.jpg",
 });
 
@@ -15,39 +17,11 @@ const sobreJsonLd = {
   "@graph": [
     {
       "@type": "AboutPage",
-      name: "Sobre a Freitas Renovações e Empreiteiro Jorge Freitas",
+      name: "Sobre a Freitas Renovações — Jorge Miguel Freitas e André Barbosa Queirós",
       url: "https://www.grupofreitasrenovacoes.pt/sobre",
       description: "História, alvarás, competências e equipa técnica da Freitas Renovações em Aveiro.",
     },
-    {
-      "@type": "Person",
-      name: CONTRACTOR_INFO.contractorName,
-      jobTitle: CONTRACTOR_INFO.jobTitle,
-      worksFor: {
-        "@type": "HomeAndConstructionBusiness",
-        name: CONTRACTOR_INFO.companyName,
-        url: CONTRACTOR_INFO.website,
-      },
-      knowsAbout: [
-        "Construção Civil",
-        "Remodelações Residenciais",
-        "Canalização",
-        "Instalações Elétricas",
-        "Impermeabilização",
-        "Isolamentos",
-      ],
-      address: {
-        "@type": "PostalAddress",
-        postalCode: CONTRACTOR_INFO.address.postalCode,
-        addressLocality: "Aveiro",
-        addressCountry: "PT",
-      },
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: CONTRACTOR_INFO.geo.latitude,
-        longitude: CONTRACTOR_INFO.geo.longitude,
-      },
-    },
+    ...foundersJsonLd,
     {
       "@type": "BreadcrumbList",
       itemListElement: [
@@ -95,10 +69,13 @@ export default function SobrePage() {
             A Equipa da Freitas Renovações
           </h1>
           <p style={{ color: "rgba(255,255,255,0.75)", fontSize: "1rem", maxWidth: "560px", lineHeight: 1.65 }}>
-            Empresa de construção civil e remodelações em Aveiro, fundada e liderada pelo Empreiteiro Jorge Freitas com forte compromisso na qualidade e em preços justos.
+            Empresa de construção civil e remodelações em Aveiro, fundada por Jorge Miguel Freitas e dirigida com André Barbosa Queirós, com forte compromisso na qualidade e em preços justos.
           </p>
         </div>
       </section>
+
+      {/* Fundadores + vídeo de apresentação */}
+      <FoundersSection variant="light" showLink={false} id="fundadores-sobre" />
 
       {/* Jorge Freitas Profile */}
       <section className="section-padding" style={{ background: "#ffffff" }}>
@@ -176,14 +153,14 @@ export default function SobrePage() {
             {/* Bio */}
             <div>
               <h2 style={{ fontSize: "1.875rem", fontWeight: 800, color: "#0A0A0A", marginBottom: "1.25rem" }}>
-                {CONTRACTOR_INFO.contractorName} — {CONTRACTOR_INFO.jobTitle}
+                A empresa — licenciada, segurada e presente em obra
               </h2>
               <div style={{ display: "flex", flexDirection: "column", gap: "1rem", color: "#525252", fontSize: "0.9375rem", lineHeight: 1.7, marginBottom: "1.75rem" }}>
                 <p>
-                  O Jorge Freitas é o empreiteiro responsável pela <strong style={{ color: "#0A0A0A" }}>Freitas Renovações</strong> em Aveiro. A sua dedicação à transparência, rigor na execução e política de <strong style={{ color: "#0A0A0A" }}>preços justos</strong> transformou a empresa numa referência de confiança na região.
+                  Jorge Miguel Freitas fundou e dirige a <strong style={{ color: "#0A0A0A" }}>Freitas Renovações</strong> em Aveiro. A sua dedicação à transparência, rigor na execução e política de <strong style={{ color: "#0A0A0A" }}>preços justos</strong> transformou a empresa numa referência de confiança na região.
                 </p>
                 <p>
-                  Jorge Freitas acompanha pessoalmente as obras, garantindo que os materiais aplicados cumprem os padrões de exigência e que a comunicação com o cliente é clara do início ao fim.
+                  Com André Barbosa Queirós na direção de operações, cada obra é acompanhada no terreno, garantindo que os materiais aplicados cumprem os padrões de exigência e que a comunicação com o cliente é clara do início ao fim.
                 </p>
                 <p>
                   A <strong style={{ color: "#0A0A0A" }}>Freitas Renovações</strong> é uma empresa devidamente licenciada com Alvará de Construção Válido e seguro de responsabilidade civil para execução de obras de construção e remodelação em Portugal.

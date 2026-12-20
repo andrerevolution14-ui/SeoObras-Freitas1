@@ -17,6 +17,7 @@ import { CONTRACTOR_INFO } from "@/lib/constants";
 import { BRAND_IMAGES } from "@/lib/brand-images";
 import { HeroVideo } from "@/components/hero-video";
 import { GoogleG } from "@/components/google-g";
+import { FoundersSection } from "@/components/founders-section";
 
 export const metadata = pageMetadata({
  title: "Obras e Remodelações em Aveiro",
@@ -77,20 +78,14 @@ const homeJsonLd = {
 
 
 // ── Conteúdos da homepage ────────────────────────────────────
-const PILLARS = [
-  { title: "Licenciada e segurada", desc: "Alvará 124371-PAR · Seguro RC ativo" },
-  { title: "Garantia escrita", desc: "Entregue no fim de cada obra" },
-  { title: "Um só responsável", desc: "Do orçamento à entrega da chave" },
-  { title: "Orçamento fechado", desc: "Discriminado linha a linha" },
-];
-
 const COMPANY_FACTS = [
   { k: "Denominação social", v: CONTRACTOR_INFO.legalName },
   { k: "Marca", v: CONTRACTOR_INFO.companyName },
   { k: "NIPC", v: CONTRACTOR_INFO.nif },
   { k: "Alvará de construção", v: CONTRACTOR_INFO.alvaraNumber.replace("Alvará ", "") },
   { k: "Seguro", v: "Responsabilidade Civil · Fidelidade · 150.000 €" },
-  { k: "Direção técnica", v: `${CONTRACTOR_INFO.contractorName}, ${CONTRACTOR_INFO.jobTitle}` },
+  { k: "Fundador e Diretor", v: "Jorge Miguel Freitas" },
+  { k: "Diretor de Operações", v: "André Barbosa Queirós" },
   { k: "Sede", v: `${CONTRACTOR_INFO.address.postalCode} Aveiro, Portugal` },
   { k: "Área de atuação", v: "Concelho de Aveiro e concelhos limítrofes" },
   { k: "Horário", v: "Seg–Sex 08:00–18:00 · Sáb 09:00–13:00" },
@@ -262,6 +257,9 @@ export default function HomePage() {
 
       </section>
 
+      {/* ── FUNDADORES + VÍDEO DE APRESENTAÇÃO ───────────── */}
+      <FoundersSection />
+
       {/* ── 7. AVALIAÇÕES GOOGLE ─────────────────────────── */}
       <GoogleReviews />
 
@@ -284,54 +282,6 @@ export default function HomePage() {
 
       {/* ── TESTEMUNHO EM DESTAQUE ──────────────────────── */}
       <FeaturedQuote />
-
-      {/* ── 5. QUEM SOMOS — JORGE FREITAS (E-E-A-T) ─────── */}
-      <section className="section-padding gf-about on-dark tex-dark" style={{ background: "#0A0A0A" }}>
-        <div className="section-container">
-          <div className="gf-about-grid">
-            <div className="gf-about-photo photo-slot" data-reveal="image">
-              <Image
-                src={BRAND_IMAGES.team.src}
-                alt={BRAND_IMAGES.team.alt}
-                fill
-                sizes="(max-width: 900px) 100vw, 45vw"
-                quality={85}
-                style={{ objectFit: "cover", objectPosition: "center 40%" }}
-              />
-              <div className="gf-about-caption">
-                <span className="font-display">Cada detalhe, à mão</span>
-                <span>Direção técnica · {CONTRACTOR_INFO.contractorName}</span>
-              </div>
-            </div>
-
-            <div>
-              <p className="section-eyebrow" style={{ color: "#8C8C8C" }}>Quem Somos</p>
-              <h2 className="section-title" style={{ color: "#ffffff" }}>
-                Supervisão Direta pelo <span className="text-metal">Empreiteiro Jorge Freitas</span>
-              </h2>
-              <p className="gf-about-lead">
-                Quem orçamenta é quem responde pela obra — do primeiro levantamento à entrega da chave.
-              </p>
-
-              <div className="gf-pillars">
-                {PILLARS.map((p, i) => (
-                  <div key={p.title} className="gf-pillar" data-reveal style={{ ["--d" as string]: `${i * 90}ms` }}>
-                    <span className="gf-pillar-num font-display">{String(i + 1).padStart(2, "0")}</span>
-                    <h3>{p.title}</h3>
-                    <p>{p.desc}</p>
-                  </div>
-                ))}
-              </div>
-
-              <Link href="/sobre" className="btn-primary" id="about-learn-more-btn">
-                Saber Mais Sobre a Nossa Empresa
-                <ArrowRight size={16} />
-              </Link>
-            </div>
-          </div>
-        </div>
-
-      </section>
 
       {/* ── 5b. A EMPRESA EM DETALHE (credibilidade institucional) ── */}
       <section className="section-padding" style={{ background: "#F4F4F2" }}>

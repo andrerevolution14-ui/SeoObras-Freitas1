@@ -9,7 +9,7 @@ export const CONTRACTOR_INFO = {
   legalName: "Esboço Lisonjeiro, Unipessoal, Lda.",
   shortName: "Freitas Renovações",
   contractorName: "Jorge Freitas",
-  jobTitle: "Empreiteiro Geral",
+  jobTitle: "Fundador e Diretor",
   alvaraNumber: "Alvará N.º 124371-PAR (Empreiteiro de Obras Particulares)",
   nif: "519 390 270",
   insurancePolicy: "Seguro de Responsabilidade Civil Ativo (Fidelidade / 150.000 €)",

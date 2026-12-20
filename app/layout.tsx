@@ -7,6 +7,7 @@ import { Footer } from "@/components/footer";
 import { MobileCtaBar } from "@/components/mobile-cta-bar";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { MotionObserver } from "@/components/motion-observer";
+import { foundersJsonLd } from "@/lib/founders";
 import { CONTRACTOR_INFO, SERVICES, PARISHES } from "@/lib/constants";
 
 // Load Inter via next/font — zero layout shift, self-hosted, no external request
@@ -143,13 +144,8 @@ const globalJsonLd = {
         "Pintura de Interiores e Exteriores",
         "Substituição de Caixilharia e Janelas",
       ],
-      founder: {
-        "@type": "Person",
-        "@id": "https://www.grupofreitasrenovacoes.pt/#jorge-freitas",
-        name: CONTRACTOR_INFO.contractorName,
-        jobTitle: CONTRACTOR_INFO.jobTitle,
-        worksFor: { "@id": "https://www.grupofreitasrenovacoes.pt/#organization" },
-      },
+      founder: foundersJsonLd[0],
+      employee: foundersJsonLd,
       address: {
         "@type": "PostalAddress",
         addressLocality: CONTRACTOR_INFO.address.city,
