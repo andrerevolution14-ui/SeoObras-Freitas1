@@ -21,7 +21,7 @@ import { FoundersSection } from "@/components/founders-section";
 
 export const metadata = pageMetadata({
  title: "Obras e Remodelações em Aveiro",
- description: "Remodelações de casas, apartamentos, cozinhas e casas de banho em Aveiro. Acompanhamento por Jorge Freitas. Peça um orçamento gratuito.",
+ description: "Remodelações de casas, apartamentos, cozinhas e casas de banho em Aveiro. Dirigida por Jorge Miguel Freitas. Peça um orçamento gratuito.",
  path: "/", image: "/og-image.jpg",
 });
 

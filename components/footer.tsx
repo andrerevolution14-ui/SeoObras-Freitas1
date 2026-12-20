@@ -25,6 +25,7 @@ const GUIDE_LINKS = [
   { href: "/blog/melhores-ideias-renovacao-low-cost-aveiro", label: "Ideias Low-Cost Aveiro" },
   { href: "/blog", label: "Blog & Todos os Guias" },
   { href: "/sobre", label: "Sobre Nós" },
+  { href: "/equipa", label: "Fundadores" },
 ];
 
 const AREA_LINKS = [

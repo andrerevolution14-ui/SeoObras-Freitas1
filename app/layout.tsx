@@ -144,7 +144,7 @@ const globalJsonLd = {
         "Pintura de Interiores e Exteriores",
         "Substituição de Caixilharia e Janelas",
       ],
-      founder: foundersJsonLd[0],
+      founder: { "@id": foundersJsonLd[0]["@id"] },
       employee: foundersJsonLd,
       address: {
         "@type": "PostalAddress",

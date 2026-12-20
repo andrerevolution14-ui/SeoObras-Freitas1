@@ -179,6 +179,7 @@ export function Header() {
               { href: "/projetos", label: "Projetos" },
               { href: "/clientes", label: "Clientes & Obras Reais" },
               { href: "/sobre", label: "Sobre Nós" },
+              { href: "/equipa", label: "Fundadores" },
             ].map((item) => (
               <Link
                 key={item.href}

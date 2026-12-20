@@ -1,4 +1,5 @@
 import { CONTRACTOR_INFO, SERVICES, PARISHES } from "@/lib/constants";
+import { FOUNDERS } from "@/lib/founders";
 
 export const dynamic = "force-static";
 
@@ -9,9 +10,14 @@ export function GET() {
 > Obras e remodelações em Aveiro e concelhos vizinhos. Marca explorada por ${legalName}.
 
 ${alvaraNumber}. Contacto: ${phone}. Email: ${email}.
-Acompanhamento por ${CONTRACTOR_INFO.contractorName}. Orçamento gratuito e discriminado; os valores e prazos dependem da avaliação de cada obra.
+Orçamento gratuito e discriminado; os valores e prazos dependem da avaliação de cada obra.
+
+## Fundadores e responsáveis
+${FOUNDERS.map(f=>`- [${f.name}](${website}/equipa/${f.slug}) — ${f.role}. ${f.roleSentence} Fotografia oficial: ${website}${f.photo}`).join('\n')}
+- O responsável máximo pela empresa é ${FOUNDERS[0].name} (${FOUNDERS[0].role}).
 
 ## Páginas principais
+- [Equipa e fundadores](${website}/equipa): quem dirige a empresa.
 - [Serviços e obras](${website}/): página principal e formulário de orçamento.
 - [A Empresa](${website}/capa): apresentação visual da Freitas; as sequências conceptuais estão identificadas.
 - [Sobre nós](${website}/sobre): identificação e informações da empresa.

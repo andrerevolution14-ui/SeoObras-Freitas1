@@ -9,12 +9,16 @@ export function FoundersSection({
   variant = "dark",
   showLink = true,
   id = "fundadores",
+  headingLevel = "h2",
 }: {
   variant?: "dark" | "light";
   showLink?: boolean;
   id?: string;
+  headingLevel?: "h1" | "h2";
 }) {
   const dark = variant === "dark";
+  const Heading = headingLevel;
+  const NameTag = headingLevel === "h1" ? "h2" : "h3";
   return (
     <section
       id={id}
@@ -29,9 +33,9 @@ export function FoundersSection({
 
           <div className="gf-founders-head">
             <p className="section-eyebrow">Quem está por trás</p>
-            <h2 id={`${id}-title`} className="section-title">
+            <Heading id={`${id}-title`} className="section-title">
               Os fundadores. <span className={dark ? "text-metal" : undefined}>Presentes em cada obra.</span>
-            </h2>
+            </Heading>
             <p className="gf-founders-lead">
               Quem lhe apresenta o orçamento é quem responde pela obra — do primeiro levantamento à entrega da chave.
             </p>
@@ -41,19 +45,21 @@ export function FoundersSection({
             <ul className="gf-founders-list">
               {FOUNDERS.map((f, i) => (
                 <li key={f.name} className="gf-founder" data-reveal style={{ ["--d" as string]: `${i * 120}ms` }}>
-                  <div className="gf-founder-photo">
-                    <Image
-                      src={f.photo}
-                      alt={f.alt}
-                      fill
-                      sizes="(max-width: 760px) 46vw, 260px"
-                      quality={85}
-                      style={{ objectFit: "cover", objectPosition: "center 18%" }}
-                    />
-                  </div>
-                  <h3 className="gf-founder-name">{f.name}</h3>
-                  <p className="gf-founder-role">{f.role}</p>
-                  <p className="gf-founder-bio">{f.bio}</p>
+                  <Link href={`/equipa/${f.slug}`} className="gf-founder-link" aria-label={`${f.name}, ${f.role} — ver perfil`}>
+                    <figure className="gf-founder-photo">
+                      <Image
+                        src={f.photo}
+                        alt={f.alt}
+                        fill
+                        sizes="(max-width: 760px) 46vw, 260px"
+                        quality={85}
+                        style={{ objectFit: "cover", objectPosition: "center 18%" }}
+                      />
+                    </figure>
+                    <NameTag className="gf-founder-name">{f.name}</NameTag>
+                    <p className="gf-founder-role">{f.role}</p>
+                    <p className="gf-founder-bio">{f.bio}</p>
+                  </Link>
                 </li>
               ))}
             </ul>
