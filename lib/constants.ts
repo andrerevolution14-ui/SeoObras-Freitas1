@@ -985,13 +985,13 @@ export const FAQ_ITEMS = [
     id: "faq1",
     question: "A Freitas Renovações é uma empresa licenciada com Alvará em Aveiro?",
     answer:
-      "Sim. A Freitas Renovações é uma empresa de construção civil e remodelações devidamente habilitada com Alvará de Construção válido emitido pelo IMPIC e apólice ativa de seguro de responsabilidade civil. Todas as obras são dirigidas pelo fundador Jorge Miguel Freitas e coordenadas em obra pelo diretor de operações André Barbosa Queirós.",
+      "Sim. A Freitas Renovações é uma empresa de construção civil e remodelações devidamente habilitada com Alvará de Construção válido emitido pelo IMPIC e apólice ativa de seguro de responsabilidade civil. Todas as obras são dirigidas pelo fundador Jorge Miguel Freitas; a gestão, os contratos e a área financeira estão a cargo do diretor de operações André Barbosa Queirós.",
   },
   {
     id: "faq-fundadores",
     question: "Quem são os fundadores e responsáveis da Freitas Renovações?",
     answer:
-      "A Freitas Renovações foi fundada por Jorge Miguel Freitas, fundador e diretor e responsável máximo pela empresa. André Barbosa Queirós é o diretor de operações e coordena equipas, prazos e materiais em cada obra. A empresa é explorada por Esboço Lisonjeiro, Unipessoal, Lda. (NIPC 519 390 270), com sede em Aveiro e Alvará 124371-PAR.",
+      "A Freitas Renovações foi fundada por Jorge Miguel Freitas, fundador e diretor e responsável máximo pela empresa. André Barbosa Queirós é o diretor de operações e responsável pela gestão, contratos, área financeira, estratégia e marketing. A empresa é explorada por Esboço Lisonjeiro, Unipessoal, Lda. (NIPC 519 390 270), com sede em Aveiro e Alvará 124371-PAR.",
   },
   {
     id: "faq2",

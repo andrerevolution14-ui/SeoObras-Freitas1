@@ -160,7 +160,7 @@ export default function SobrePage() {
                   Jorge Miguel Freitas fundou e dirige a <strong style={{ color: "#0A0A0A" }}>Freitas Renovações</strong> em Aveiro. A sua dedicação à transparência, rigor na execução e política de <strong style={{ color: "#0A0A0A" }}>preços justos</strong> transformou a empresa numa referência de confiança na região.
                 </p>
                 <p>
-                  Com André Barbosa Queirós na direção de operações, cada obra é acompanhada no terreno, garantindo que os materiais aplicados cumprem os padrões de exigência e que a comunicação com o cliente é clara do início ao fim.
+                  Jorge acompanha as obras no terreno, garantindo que os materiais aplicados cumprem os padrões de exigência. André Barbosa Queirós, diretor de operações, assegura a gestão, os contratos e a área financeira, para que a comunicação com o cliente seja clara do início ao fim.
                 </p>
                 <p>
                   A <strong style={{ color: "#0A0A0A" }}>Freitas Renovações</strong> é uma empresa devidamente licenciada com Alvará de Construção Válido e seguro de responsabilidade civil para execução de obras de construção e remodelação em Portugal.
