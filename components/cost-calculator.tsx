@@ -146,7 +146,7 @@ export function CostCalculator({
                         border: isSelected
                           ? "2px solid #171717"
                           : "1.5px solid #E5E5E3",
-                        background: isSelected ? "#0A0A0A" : "#ffffff",
+                        background: isSelected ? "#0A1F45" : "#ffffff",
                         color: isSelected ? "#D4D4D4" : "#1F1F1F",
                         fontWeight: isSelected ? 800 : 600,
                         fontSize: "0.8125rem",
@@ -337,7 +337,7 @@ export function CostCalculator({
           {/* Results Column */}
           <div
             className="on-dark" style={{
-              background: "linear-gradient(135deg, #0A0A0A 0%, #171717 100%)",
+              background: "linear-gradient(135deg, #0A1F45 0%, #0F2B5C 100%)",
               padding: "2rem",
               color: "#ffffff",
               display: "flex",

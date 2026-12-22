@@ -22,7 +22,7 @@ export function MobileCtaBar() {
       <div
         className="mobile-cta-bar"
         style={{
-          background: "#0A0A0A",
+          background: "#0A1F45",
           borderTop: "1px solid rgba(255,255,255,0.12)",
           width: "100%",
           maxWidth: "100vw",

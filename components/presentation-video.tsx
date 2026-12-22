@@ -17,6 +17,7 @@ export function PresentationVideo() {
   };
 
   return (
+    <figure className="gf-pv-wrap">
     <div className="gf-pv" data-reveal="image">
       {playing ? (
         <video
@@ -43,12 +44,13 @@ export function PresentationVideo() {
           <span className="gf-pv-play">
             <Play size={26} fill="currentColor" />
           </span>
-          <span className="gf-pv-label">
-            <strong>Vídeo de apresentação</strong>
-            <span>{src ? "Conheça quem faz a sua obra" : "Brevemente"}</span>
-          </span>
         </button>
       )}
     </div>
+      <figcaption className="gf-pv-caption">
+        <strong>{src ? "Ver apresentação" : "Vídeo de apresentação"}</strong>
+        <span>{src ? `Jorge Miguel Freitas · ${PRESENTATION_VIDEO.durationLabel}` : "Brevemente"}</span>
+      </figcaption>
+    </figure>
   );
 }

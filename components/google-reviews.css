@@ -60,7 +60,7 @@
         .gf-rs-who { font-size: 0.75rem; color: #6B6B6B; }
         .gf-rs-who strong { color: #0A0A0A; font-weight: 600; }
         .gf-rev-pop { border: 0; padding: 0; background: transparent; inset: 0; margin: auto; width: min(620px, calc(100vw - 2rem)); height: fit-content; max-height: 90dvh; overflow: auto; }
-        .gf-rev-pop::backdrop { background: rgba(5, 5, 5, 0.85); }
+        .gf-rev-pop::backdrop { background: rgba(6, 22, 54, 0.85); }
         /* Escondidas por defeito (browsers sem "popover" mostravam-nas todas abertas) */
         .gf-rev-pop:not(.is-open) { display: none; }
         .gf-rev-pop:popover-open { display: block; }

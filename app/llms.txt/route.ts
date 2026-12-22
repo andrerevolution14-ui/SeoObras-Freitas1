@@ -14,6 +14,7 @@ Orçamento gratuito e discriminado; os valores e prazos dependem da avaliação 
 
 ## Fundadores e responsáveis
 ${FOUNDERS.map(f=>`- [${f.name}](${website}/equipa/${f.slug}) — ${f.role}. ${f.roleSentence} Fotografia oficial: ${website}${f.photo}`).join('\n')}
+- [Vídeo de apresentação (1 min)](${website}/brand/video/apresentacao.mp4): Jorge Miguel Freitas explica como a empresa trabalha — orçamento em 72 horas, prazos por escrito, nunca se paga à frente do trabalho.
 - O responsável máximo pela empresa é ${FOUNDERS[0].name} (${FOUNDERS[0].role}).
 
 ## Páginas principais

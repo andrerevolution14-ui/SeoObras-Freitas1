@@ -76,7 +76,7 @@ export default async function BlogPostPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
 
       {/* Hero */}
-      <section className="on-dark" style={{ background: "linear-gradient(135deg, #0A0A0A, #171717)", padding: "7.5rem 0 4rem" }}>
+      <section className="on-dark" style={{ background: "linear-gradient(135deg, #0A1F45, #0F2B5C)", padding: "7.5rem 0 4rem" }}>
         <div className="section-container" style={{ maxWidth: "840px" }}>
           {/* Breadcrumb */}
           <nav style={{ marginBottom: "1.25rem", display: "flex", gap: "0.5rem", alignItems: "center", fontSize: "0.8125rem" }}>
@@ -177,7 +177,7 @@ export default async function BlogPostPage({ params }: Props) {
           </div>
 
           {/* Internal Silo Links */}
-          <div style={{ marginTop: "2.5rem", padding: "1.5rem", background: "rgba(10, 10, 10, 0.04)", border: "1px solid rgba(10, 10, 10, 0.1)", borderRadius: "0.5rem" }}>
+          <div style={{ marginTop: "2.5rem", padding: "1.5rem", background: "rgba(6, 22, 54, 0.04)", border: "1px solid rgba(10, 10, 10, 0.1)", borderRadius: "0.5rem" }}>
             <h3 style={{ fontWeight: 800, color: "#0A0A0A", fontSize: "1rem", marginBottom: "0.75rem" }}>
               Serviços Relacionados em Aveiro:
             </h3>
@@ -201,7 +201,7 @@ export default async function BlogPostPage({ params }: Props) {
           <div
             className="on-dark" style={{
               marginTop: "3rem",
-              background: "linear-gradient(135deg, #0A0A0A, #171717)",
+              background: "linear-gradient(135deg, #0A1F45, #0F2B5C)",
               borderRadius: "0.5rem",
               padding: "2rem",
               color: "#ffffff",

@@ -122,7 +122,7 @@ export default function CreditoObrasPage() {
       {/* ── 1. HERO SECTION ───────────────────────────── */}
       <section
         className="on-dark" style={{
-          backgroundColor: "#0A0A0A",
+          backgroundColor: "#0A1F45",
           backgroundImage:
             "linear-gradient(105deg, rgba(10, 10, 10, 0.88) 0%, rgba(10, 10, 10, 0.68) 55%, rgba(23, 23, 23, 0.32) 100%), url('/brand/paginas/credito.webp')",
           backgroundSize: "cover",
@@ -270,7 +270,7 @@ export default function CreditoObrasPage() {
             {/* Extra Card: Segurança Regulamentada */}
             <div
               className="on-dark" style={{
-                background: "linear-gradient(135deg, #0A0A0A 0%, #171717 100%)",
+                background: "linear-gradient(135deg, #0A1F45 0%, #0F2B5C 100%)",
                 borderRadius: "0.75rem",
                 padding: "1.75rem",
                 color: "#ffffff",
@@ -374,7 +374,7 @@ export default function CreditoObrasPage() {
                     width: "44px",
                     height: "44px",
                     borderRadius: "0.5rem",
-                    background: "#0A0A0A",
+                    background: "#0A1F45",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -524,7 +524,7 @@ export default function CreditoObrasPage() {
               className="on-dark" style={{
                 display: "grid",
                 gridTemplateColumns: "1.2fr 1fr 1fr 1fr",
-                background: "#0A0A0A",
+                background: "#0A1F45",
                 color: "#ffffff",
                 padding: "1rem 1.25rem",
                 fontWeight: 700,
@@ -708,7 +708,7 @@ export default function CreditoObrasPage() {
                 display: "inline-flex",
                 alignItems: "center",
                 gap: "0.5rem",
-                background: "#0A0A0A",
+                background: "#0A1F45",
                 color: "#ffffff",
                 fontWeight: 800,
                 padding: "0.875rem 1.75rem",
@@ -729,7 +729,7 @@ export default function CreditoObrasPage() {
                 display: "inline-flex",
                 alignItems: "center",
                 gap: "0.5rem",
-                background: "rgba(10, 10, 10, 0.12)",
+                background: "rgba(6, 22, 54, 0.12)",
                 color: "#0A0A0A",
                 fontWeight: 800,
                 padding: "0.875rem 1.75rem",

@@ -157,7 +157,7 @@ export default function ClientesPage() {
       <section
         aria-label="O que dizem os nossos clientes — Obras e remodelações reais em Aveiro"
         className="on-dark" style={{
-          backgroundColor: "#0A0A0A",
+          backgroundColor: "#0A1F45",
           backgroundImage:
             "linear-gradient(180deg, rgba(10, 10, 10, 0.90) 0%, rgba(10, 10, 10, 0.85) 55%, rgba(10, 10, 10, 0.92) 100%), url('/heroes/casal-sala-renovada.jpg')",
           backgroundSize: "cover",
@@ -280,7 +280,7 @@ export default function ClientesPage() {
       {/* ── 4. CTA FINAL ── */}
       <section
         className="on-dark" style={{
-          backgroundColor: "#0A0A0A",
+          backgroundColor: "#0A1F45",
           backgroundImage:
             "linear-gradient(135deg, rgba(10, 10, 10, 0.88) 0%, rgba(23, 23, 23, 0.78) 100%), url('/heroes/casal-chaves-casa.jpg')",
           backgroundSize: "cover",
@@ -375,7 +375,7 @@ export default function ClientesPage() {
           width: 44px;
           height: 44px;
           border-radius: 0.5rem;
-          background: #0A0A0A;
+          background: #0A1F45;
           color: #D4D4D4;
           display: flex;
           align-items: center;

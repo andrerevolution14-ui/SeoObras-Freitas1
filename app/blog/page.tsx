@@ -58,7 +58,7 @@ export default function BlogIndexPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogJsonLd) }}
       />
       {/* Hero */}
-      <section className="on-dark" style={{ background: "linear-gradient(135deg, #0A0A0A, #171717)", padding: "7.5rem 0 4rem" }}>
+      <section className="on-dark" style={{ background: "linear-gradient(135deg, #0A1F45, #0F2B5C)", padding: "7.5rem 0 4rem" }}>
         <div className="section-container">
           <nav style={{ marginBottom: "1.25rem", display: "flex", gap: "0.5rem", alignItems: "center", fontSize: "0.8125rem" }}>
             <Link href="/" style={{ color: "rgba(255,255,255,0.6)", textDecoration: "none" }}>Início</Link>
@@ -93,7 +93,7 @@ export default function BlogIndexPage() {
                 }}
               >
                 {/* Image Header */}
-                <div className="on-dark" style={{ position: "relative", height: "190px", width: "100%", overflow: "hidden", background: "#0A0A0A" }}>
+                <div className="on-dark" style={{ position: "relative", height: "190px", width: "100%", overflow: "hidden", background: "#0A1F45" }}>
                   <Image sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 800px" width={1200} height={800}
                     src={post.image}
                     alt={`${post.title} — Artigo de remodelações em Aveiro por Jorge Freitas`}
@@ -104,7 +104,7 @@ export default function BlogIndexPage() {
                       position: "absolute",
                       top: "0.75rem",
                       left: "0.75rem",
-                      background: "rgba(10, 10, 10, 0.9)",
+                      background: "rgba(6, 22, 54, 0.9)",
                       color: "#D4D4D4",
                       fontSize: "0.6875rem",
                       fontWeight: 800,
@@ -172,7 +172,7 @@ export default function BlogIndexPage() {
           <p style={{ color: "#0A0A0A", fontSize: "1rem", marginBottom: "1.5rem", opacity: 0.9 }}>
             Fale diretamente com o Empreiteiro Jorge Freitas e receba um orçamento gratuito com preço justo.
           </p>
-          <Link href="/#hero-form" className="btn-primary" style={{ display: "inline-flex", background: "#0A0A0A", color: "#fff", boxShadow: "0 4px 20px rgba(0,0,0,0.25)" }}>
+          <Link href="/#hero-form" className="btn-primary" style={{ display: "inline-flex", background: "#0A1F45", color: "#fff", boxShadow: "0 4px 20px rgba(0,0,0,0.25)" }}>
             Solicitar Orçamento Grátis
             <ArrowRight size={16} />
           </Link>

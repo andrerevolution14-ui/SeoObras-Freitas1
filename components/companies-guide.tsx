@@ -175,7 +175,7 @@ export function CompaniesGuide() {
         <div
           className="on-dark" style={{
             marginTop: "3rem",
-            background: "#0A0A0A",
+            background: "#0A1F45",
             borderRadius: "0.75rem",
             padding: "1.75rem 2rem",
             color: "#ffffff",

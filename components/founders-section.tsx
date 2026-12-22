@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { FOUNDERS } from "@/lib/founders";
+import { FOUNDERS, presentationVideoJsonLd } from "@/lib/founders";
 import { PresentationVideo } from "@/components/presentation-video";
 
 /** Fundadores + vídeo de apresentação vertical. `variant="light"` para fundo claro. */
@@ -25,6 +25,10 @@ export function FoundersSection({
       aria-labelledby={`${id}-title`}
       className={`section-padding gf-founders ${dark ? "on-dark tex-dark is-dark" : "on-light is-light"}`}
     >
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", ...presentationVideoJsonLd }) }}
+      />
       <div className="section-container">
         <div className="gf-founders-grid">
           <div className="gf-founders-video">

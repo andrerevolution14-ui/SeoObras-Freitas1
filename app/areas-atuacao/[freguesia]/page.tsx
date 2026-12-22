@@ -94,7 +94,7 @@ export default async function ParishPage({ params }: Props) {
       {/* Hero */}
       <section
         className="on-dark" style={{
-          backgroundColor: "#0A0A0A",
+          backgroundColor: "#0A1F45",
           backgroundImage:
             "linear-gradient(105deg, rgba(10, 10, 10, 0.90) 0%, rgba(10, 10, 10, 0.78) 55%, rgba(23, 23, 23, 0.58) 100%), url('/heroes/aveiro-barra-costa.jpg')",
           backgroundSize: "cover",
@@ -288,7 +288,7 @@ export default async function ParishPage({ params }: Props) {
                       position: "absolute",
                       bottom: "0.75rem",
                       left: "0.75rem",
-                      background: "rgba(10, 10, 10, 0.88)",
+                      background: "rgba(6, 22, 54, 0.88)",
                       color: "#D4D4D4",
                       fontSize: "0.75rem",
                       fontWeight: 700,

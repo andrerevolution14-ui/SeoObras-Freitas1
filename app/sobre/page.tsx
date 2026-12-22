@@ -50,7 +50,7 @@ export default function SobrePage() {
       {/* Hero */}
       <section
         className="on-dark" style={{
-          backgroundColor: "#0A0A0A",
+          backgroundColor: "#0A1F45",
           backgroundImage:
             "linear-gradient(105deg, rgba(10, 10, 10, 0.88) 0%, rgba(10, 10, 10, 0.68) 55%, rgba(23, 23, 23, 0.32) 100%), url('/brand/paginas/sobre.webp')",
           backgroundSize: "cover",
@@ -92,7 +92,7 @@ export default function SobrePage() {
                   marginBottom: "1rem",
                   border: "1.5px solid #D4D4D4",
                   boxShadow: "0 10px 30px rgba(10, 10, 10, 0.15)",
-                  background: "linear-gradient(135deg, #0A0A0A, #171717)",
+                  background: "linear-gradient(135deg, #0A1F45, #0F2B5C)",
                   textAlign: "center",
                   display: "flex",
                   flexDirection: "column",
@@ -208,7 +208,7 @@ export default function SobrePage() {
       <section
         id="localizacao"
         className="on-dark section-padding"
-        style={{ background: "linear-gradient(135deg, #0A0A0A, #171717)" }}
+        style={{ background: "linear-gradient(135deg, #0A1F45, #0F2B5C)" }}
       >
         <div className="section-container" style={{ maxWidth: "760px" }}>
           <p className="section-eyebrow" style={{ color: "#D4D4D4" }}>Localização Real</p>
@@ -249,7 +249,7 @@ export default function SobrePage() {
           <h2 style={{ fontSize: "1.75rem", fontWeight: 900, color: "#0A0A0A", marginBottom: "0.75rem" }}>
             Pronto para solicitar o seu orçamento?
           </h2>
-          <Link href="/#hero-form" className="btn-primary" style={{ display: "inline-flex", background: "#0A0A0A", color: "#fff", boxShadow: "0 4px 20px rgba(0,0,0,0.25)" }}>
+          <Link href="/#hero-form" className="btn-primary" style={{ display: "inline-flex", background: "#0A1F45", color: "#fff", boxShadow: "0 4px 20px rgba(0,0,0,0.25)" }}>
             Pedir Orçamento Grátis e Transparente
             <ArrowRight size={16} />
           </Link>

@@ -58,7 +58,7 @@ export default function AreasAtuacaoPage() {
       {/* Hero */}
       <section
         className="on-dark" style={{
-          backgroundColor: "#0A0A0A",
+          backgroundColor: "#0A1F45",
           backgroundImage:
             "linear-gradient(105deg, rgba(10, 10, 10, 0.88) 0%, rgba(10, 10, 10, 0.74) 55%, rgba(23, 23, 23, 0.50) 100%), url('/heroes/aveiro-ria-moliceiros.jpg')",
           backgroundSize: "cover",
@@ -235,7 +235,7 @@ export default function AreasAtuacaoPage() {
           <p style={{ color: "rgba(10, 10, 10,0.8)", marginBottom: "1.5rem", fontSize: "0.9375rem" }}>
             Avaliamos o local gratuitamente em Aveiro, Ílhavo, Águeda, Estarreja, Vagos e praias. Resposta garantida em até 12 horas.
           </p>
-          <a href={`tel:${CONTRACTOR_INFO.phone}`} className="btn-primary" style={{ background: "#0A0A0A", color: "#fff" }} id="areas-bottom-phone">
+          <a href={`tel:${CONTRACTOR_INFO.phone}`} className="btn-primary" style={{ background: "#0A1F45", color: "#fff" }} id="areas-bottom-phone">
             <Phone size={16} />
             Ligar: {CONTRACTOR_INFO.phoneDisplay}
           </a>

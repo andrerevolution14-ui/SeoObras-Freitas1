@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       images: img(
         "/og-image.jpg",
         ...FOUNDERS.map((f) => f.photo),
+        "/equipa/apresentacao-poster.jpg",
         "/brand/obra/fase-0.webp",
         "/brand/obra/fase-3.webp",
         "/brand/obra/fase-7.webp",

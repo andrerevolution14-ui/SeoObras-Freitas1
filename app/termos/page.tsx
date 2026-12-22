@@ -50,7 +50,7 @@ export default function TermosPage() {
       {/* Hero Header */}
       <section
         className="on-dark" style={{
-          background: "linear-gradient(135deg, #0A0A0A 0%, #171717 100%)",
+          background: "linear-gradient(135deg, #0A1F45 0%, #0F2B5C 100%)",
           padding: "7.5rem 0 4rem",
           color: "#ffffff",
         }}

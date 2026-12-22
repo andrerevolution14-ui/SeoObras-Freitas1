@@ -29,7 +29,7 @@
           left: -1px;
           right: -1px;
           height: 2px;
-          background: #0A0A0A;
+          background: #0A1F45;
           transform: scaleX(0);
           transform-origin: left;
           transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
@@ -69,11 +69,11 @@
         .gf-svc-link svg { color: #0A0A0A; transition: transform 0.3s ease; }
         .gf-svc:hover .gf-svc-link svg { transform: translate(2px, -2px); }
         .gf-svc-cta {
-          background: #0A0A0A;
+          background: #0A1F45;
           justify-content: space-between;
           gap: 2rem;
         }
-        .gf-svc-cta:hover { background: #0A0A0A; }
+        .gf-svc-cta:hover { background: #0A1F45; }
         .gf-svc-cta { grid-column: span 2; flex-direction: row; align-items: center; }
         .gf-svc-cta::before { display: none; }
         .gf-svc-cta .btn-primary { white-space: nowrap; flex-shrink: 0; }
@@ -99,6 +99,6 @@
           .gf-svc-desc, .gf-svc-feats { display: none; }
           .gf-svc-link { grid-column: 3; grid-row: 1; margin: 0; font-size: 0; gap: 0; }
           .gf-svc-link svg { width: 18px; height: 18px; }
-          .gf-svc-cta { display: flex; margin-top: 1.5rem; padding: 1.75rem 1.25rem; background: #0A0A0A !important; }
+          .gf-svc-cta { display: flex; margin-top: 1.5rem; padding: 1.75rem 1.25rem; background: #0A1F45 !important; }
           .gf-svc-cta-title { font-size: 1.25rem; }
         }

@@ -112,10 +112,35 @@ export const founderBySlug = (slug: string) => FOUNDERS.find((f) => f.slug === s
 export const profileUrl = (f: Founder) => `${SITE}/equipa/${f.slug}`;
 
 export const PRESENTATION_VIDEO = {
-  /** Deixe vazio até o vídeo estar disponível. */
-  src: "",
+  src: "/brand/video/apresentacao.mp4",
   poster: "/equipa/apresentacao-poster.webp",
-  title: "Vídeo de apresentação da Freitas Renovações com Jorge Miguel Freitas e André Barbosa Queirós",
+  posterJpg: "/equipa/apresentacao-poster.jpg",
+  duration: "PT59S",
+  durationLabel: "1 min",
+  uploadDate: "2026-12-22",
+  title: "Freitas Renovações — apresentação por Jorge Miguel Freitas",
+  description:
+    "Jorge Miguel Freitas, fundador e diretor da Freitas Renovações, explica como a empresa faz obras e remodelações em Aveiro: orçamento discriminado em 72 horas, prazo de início e fim por escrito, nunca paga à frente do trabalho, alvará 124371-PAR e visita técnica gratuita feita pelo próprio fundador.",
+};
+
+/** Schema.org VideoObject do vídeo de apresentação. */
+export const presentationVideoJsonLd = {
+  "@type": "VideoObject",
+  "@id": `${SITE}/#video-apresentacao`,
+  name: PRESENTATION_VIDEO.title,
+  description: PRESENTATION_VIDEO.description,
+  thumbnailUrl: [`${SITE}${PRESENTATION_VIDEO.posterJpg}`],
+  contentUrl: `${SITE}${PRESENTATION_VIDEO.src}`,
+  uploadDate: `${PRESENTATION_VIDEO.uploadDate}T10:00:00+00:00`,
+  duration: PRESENTATION_VIDEO.duration,
+  inLanguage: "pt-PT",
+  width: 720,
+  height: 1280,
+  isFamilyFriendly: true,
+  publisher: { "@id": ORG_ID },
+  actor: { "@id": `${SITE}/#jorge-freitas` },
+  about: { "@id": ORG_ID },
+  keywords: "obras Aveiro, remodelações Aveiro, empreiteiro Aveiro, Jorge Miguel Freitas, Freitas Renovações",
 };
 
 /** ImageObject da fotografia de um fundador (Google Imagens / Knowledge Graph). */

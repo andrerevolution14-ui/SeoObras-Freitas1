@@ -56,7 +56,7 @@ export default function ProjetosPage() {
       {/* Hero */}
       <section
         className="on-dark" style={{
-          backgroundColor: "#0A0A0A",
+          backgroundColor: "#0A1F45",
           backgroundImage:
             "linear-gradient(105deg, rgba(10, 10, 10, 0.88) 0%, rgba(10, 10, 10, 0.68) 55%, rgba(23, 23, 23, 0.32) 100%), url('/brand/paginas/projetos.webp')",
           backgroundSize: "cover",
@@ -114,7 +114,7 @@ export default function ProjetosPage() {
                 className="card-hover"
               >
                 {/* Real Image Container with proper Alt Text */}
-                <div className="on-dark" style={{ position: "relative", height: "220px", width: "100%", overflow: "hidden", background: "#0A0A0A" }}>
+                <div className="on-dark" style={{ position: "relative", height: "220px", width: "100%", overflow: "hidden", background: "#0A1F45" }}>
                   <Image sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 800px" width={1200} height={800}
                     src={item.image}
                     alt={item.altText || `${item.title} em ${item.parish} Aveiro`}
@@ -129,7 +129,7 @@ export default function ProjetosPage() {
                       position: "absolute",
                       top: "0.75rem",
                       left: "0.75rem",
-                      background: "rgba(10, 10, 10, 0.9)",
+                      background: "rgba(6, 22, 54, 0.9)",
                       color: "#D4D4D4",
                       fontSize: "0.6875rem",
                       fontWeight: 800,
@@ -213,14 +213,14 @@ export default function ProjetosPage() {
             Peça hoje um orçamento gratuito e sem compromisso. Resposta em menos de 12 horas.
           </p>
           <div style={{ display: "flex", gap: "0.75rem", justifyContent: "center", flexWrap: "wrap" }}>
-            <Link href="/orcamento" className="btn-primary" style={{ display: "inline-flex", background: "#0A0A0A", color: "#fff", boxShadow: "0 4px 20px rgba(0,0,0,0.25)" }}>
+            <Link href="/orcamento" className="btn-primary" style={{ display: "inline-flex", background: "#0A1F45", color: "#fff", boxShadow: "0 4px 20px rgba(0,0,0,0.25)" }}>
               Pedir Orçamento Gratuito
               <ArrowRight size={16} />
             </Link>
             <a
               href={`tel:${CONTRACTOR_INFO.phone}`}
               className="btn-secondary"
-              style={{ background: "rgba(10, 10, 10, 0.1)", color: "#0A0A0A", border: "2px solid rgba(10, 10, 10, 0.25)" }}
+              style={{ background: "rgba(6, 22, 54, 0.1)", color: "#0A0A0A", border: "2px solid rgba(10, 10, 10, 0.25)" }}
             >
               Ligar {CONTRACTOR_INFO.phoneDisplay}
             </a>
