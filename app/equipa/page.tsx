@@ -44,7 +44,7 @@ export default function EquipaPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <div style={{ background: "#0A1F45", height: 72 }} aria-hidden="true" />
+      <div style={{ background: "#0A0A0A", height: 72 }} aria-hidden="true" />
       <FoundersSection id="equipa" headingLevel="h1" />
     </>
   );

@@ -93,7 +93,7 @@ export function PastProjectsPricing() {
                   padding: "0.5rem 1rem",
                   borderRadius: "2rem",
                   border: isSelected ? "2px solid #171717" : "1.5px solid #E5E5E3",
-                  background: isSelected ? "#0A1F45" : "#F7F7F5",
+                  background: isSelected ? "#0A0A0A" : "#F7F7F5",
                   color: isSelected ? "#D4D4D4" : "#525252",
                   fontWeight: isSelected ? 800 : 600,
                   fontSize: "0.8125rem",
@@ -139,7 +139,7 @@ export function PastProjectsPricing() {
                     height: "230px",
                     width: "100%",
                     overflow: "hidden",
-                    background: "#0A1F45",
+                    background: "#0A0A0A",
                   }}
                 >
                   <Image sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 800px" width={1200} height={800}
@@ -160,7 +160,7 @@ export function PastProjectsPricing() {
                       position: "absolute",
                       top: "0.75rem",
                       left: "0.75rem",
-                      background: "rgba(6, 22, 54, 0.9)",
+                      background: "rgba(10, 10, 10, 0.9)",
                       color: "#D4D4D4",
                       fontSize: "0.6875rem",
                       fontWeight: 800,
@@ -201,7 +201,7 @@ export function PastProjectsPricing() {
                       display: "flex",
                       justifyContent: "space-between",
                       alignItems: "center",
-                      background: "rgba(6, 22, 54, 0.85)",
+                      background: "rgba(10, 10, 10, 0.85)",
                       backdropFilter: "blur(6px)",
                       padding: "0.4rem 0.75rem",
                       borderRadius: "0.375rem",
@@ -343,7 +343,7 @@ export function PastProjectsPricing() {
                         display: "inline-flex",
                         alignItems: "center",
                         gap: "0.35rem",
-                        background: "#0A1F45",
+                        background: "#0A0A0A",
                         color: "#D4D4D4",
                         fontSize: "0.8125rem",
                         fontWeight: 800,
@@ -367,7 +367,7 @@ export function PastProjectsPricing() {
         <div
           className="on-dark" style={{
             marginTop: "3rem",
-            background: "linear-gradient(135deg, #0A1F45 0%, #0F2B5C 100%)",
+            background: "linear-gradient(135deg, #0A0A0A 0%, #171717 100%)",
             borderRadius: "0.75rem",
             padding: "2rem",
             color: "#ffffff",

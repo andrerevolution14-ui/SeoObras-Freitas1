@@ -57,7 +57,7 @@ export default function OrcamentoPage() {
       {/* Hero */}
       <section
         className="on-dark" style={{
-          backgroundColor: "#0A1F45",
+          backgroundColor: "#0A0A0A",
           backgroundImage:
             "linear-gradient(105deg, rgba(10, 10, 10, 0.88) 0%, rgba(10, 10, 10, 0.68) 55%, rgba(23, 23, 23, 0.32) 100%), url('/brand/paginas/orcamento.webp')",
           backgroundSize: "cover",
@@ -119,7 +119,7 @@ export default function OrcamentoPage() {
 
               {/* Phone CTA */}
               <div className="on-dark" style={{
-                background: "#0A1F45", borderRadius: "0.75rem", padding: "1.75rem",
+                background: "#0A0A0A", borderRadius: "0.75rem", padding: "1.75rem",
                 marginBottom: "1.25rem", border: "2px solid rgba(128, 128, 128,0.3)",
               }}>
                 <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", marginBottom: "0.75rem" }}>

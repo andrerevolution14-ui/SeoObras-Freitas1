@@ -208,7 +208,7 @@ function SliderCard({ project }: { project: BeforeAfterProject }) {
             bottom: "0.625rem",
             left: "50%",
             transform: "translateX(-50%)",
-            background: "rgba(6, 22, 54, 0.75)",
+            background: "rgba(10, 10, 10, 0.75)",
             color: "#ffffff",
             fontSize: "0.65rem",
             fontWeight: 600,

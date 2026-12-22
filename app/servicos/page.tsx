@@ -89,7 +89,7 @@ export default function ServicosPage() {
       {/* Hero */}
       <section
         className="on-dark" style={{
-          backgroundColor: "#0A1F45",
+          backgroundColor: "#0A0A0A",
           backgroundImage:
             "linear-gradient(105deg, rgba(10, 10, 10, 0.88) 0%, rgba(10, 10, 10, 0.68) 55%, rgba(23, 23, 23, 0.32) 100%), url('/brand/servicos/remodelacao-geral.webp')",
           backgroundSize: "cover",
@@ -191,7 +191,7 @@ export default function ServicosPage() {
       </section>
 
       {/* Why Us Strip */}
-      <section className="on-dark" style={{ background: "#0A1F45", padding: "3rem 0" }}>
+      <section className="on-dark" style={{ background: "#0A0A0A", padding: "3rem 0" }}>
         <div className="section-container">
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "1.5rem", textAlign: "center" }}>
             {[
@@ -219,13 +219,13 @@ export default function ServicosPage() {
             Descreva o problema e o Jorge Freitas dará uma resposta em menos de 12 horas.
           </p>
           <div style={{ display: "flex", gap: "0.75rem", justifyContent: "center", flexWrap: "wrap" }}>
-            <a href={`tel:${CONTRACTOR_INFO.phone}`} className="btn-primary" style={{ background: "#0A1F45", color: "#fff" }} id="servicos-bottom-phone">
+            <a href={`tel:${CONTRACTOR_INFO.phone}`} className="btn-primary" style={{ background: "#0A0A0A", color: "#fff" }} id="servicos-bottom-phone">
               <Phone size={16} />
               Ligar Agora
             </a>
             <Link href="/orcamento" style={{
               display: "inline-flex", alignItems: "center", gap: "0.5rem",
-              background: "rgba(6, 22, 54,0.1)", color: "#0A0A0A", fontWeight: 700,
+              background: "rgba(10, 10, 10,0.1)", color: "#0A0A0A", fontWeight: 700,
               padding: "0.75rem 1.5rem", borderRadius: "0.375rem", textDecoration: "none",
               border: "2px solid rgba(10, 10, 10,0.25)",
             }}>

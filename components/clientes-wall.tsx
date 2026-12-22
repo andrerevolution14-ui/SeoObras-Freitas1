@@ -367,7 +367,7 @@ export function ClientesWall() {
             position: "fixed",
             inset: 0,
             zIndex: 110,
-            background: "rgba(6, 22, 54, 0.88)",
+            background: "rgba(10, 10, 10, 0.88)",
             backdropFilter: "blur(8px)",
             display: "flex",
             alignItems: "center",
@@ -397,7 +397,7 @@ export function ClientesWall() {
                 top: "0.85rem",
                 right: "0.85rem",
                 zIndex: 10,
-                background: "rgba(6, 22, 54, 0.85)",
+                background: "rgba(10, 10, 10, 0.85)",
                 color: "#ffffff",
                 border: "none",
                 borderRadius: "50%",
@@ -413,7 +413,7 @@ export function ClientesWall() {
             </button>
 
             {lightboxItem.image && (
-              <div className="on-dark" style={{ background: "#061636", textAlign: "center", maxHeight: "500px", overflow: "hidden" }}>
+              <div className="on-dark" style={{ background: "#050505", textAlign: "center", maxHeight: "500px", overflow: "hidden" }}>
                 <Image sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 800px" width={1200} height={800}
                   src={lightboxItem.image}
                   alt={lightboxItem.imageAlt || lightboxItem.headline}
@@ -433,7 +433,7 @@ export function ClientesWall() {
               <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "0.5rem", flexWrap: "wrap" }}>
                 <span
                   style={{
-                    background: "#0A1F45",
+                    background: "#0A0A0A",
                     color: "#D4D4D4",
                     fontSize: "0.7rem",
                     fontWeight: 800,

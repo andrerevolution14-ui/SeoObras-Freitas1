@@ -36,7 +36,7 @@ const interTight = Inter_Tight({
   preload: true,
 });
 
-export const viewport: Viewport = { themeColor: "#0A1F45", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#0A0A0A", width: "device-width", initialScale: 1 };
 
 export const metadata: Metadata = {
   title: {

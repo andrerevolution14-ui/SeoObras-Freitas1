@@ -9,7 +9,7 @@ export function VerdemontShowcase() {
     <section
       id="projeto-destaque-verdemont"
       className="on-dark" style={{
-        background: "linear-gradient(135deg, #0A1F45 0%, #112E61 50%, #0A1F45 100%)",
+        background: "linear-gradient(135deg, #0A0A0A 0%, #1a1a1a 50%, #0A0A0A 100%)",
         color: "#ffffff",
         position: "relative",
         overflow: "hidden",
@@ -27,7 +27,7 @@ export function VerdemontShowcase() {
           width: "450px",
           height: "450px",
           borderRadius: "50%",
-          background: "radial-gradient(circle, rgba(128, 128, 128, 0.15) 0%, rgba(6, 22, 54, 0) 70%)",
+          background: "radial-gradient(circle, rgba(128, 128, 128, 0.15) 0%, rgba(10, 10, 10, 0) 70%)",
           pointerEvents: "none",
         }}
       />
@@ -200,7 +200,7 @@ export function VerdemontShowcase() {
                 overflow: "hidden",
                 border: "2px solid rgba(128, 128, 128, 0.4)",
                 boxShadow: "0 15px 50px rgba(0,0,0,0.5)",
-                background: "#0A1F45",
+                background: "#0A0A0A",
               }}
             >
               <div style={{ position: "relative", width: "100%", height: "440px" }}>
@@ -222,7 +222,7 @@ export function VerdemontShowcase() {
                 style={{
                   position: "absolute",
                   inset: 0,
-                  background: "linear-gradient(to top, rgba(6, 22, 54, 0.95) 0%, rgba(6, 22, 54, 0.2) 60%, transparent 100%)",
+                  background: "linear-gradient(to top, rgba(10, 10, 10, 0.95) 0%, rgba(10, 10, 10, 0.2) 60%, transparent 100%)",
                 }}
               />
 

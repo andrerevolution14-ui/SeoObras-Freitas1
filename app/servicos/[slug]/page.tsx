@@ -97,7 +97,7 @@ export default async function ServicePage({ params }: Props) {
       {/* Hero */}
       <section
         className="on-dark" style={{
-          backgroundColor: "#0A1F45",
+          backgroundColor: "#0A0A0A",
           padding: "7.5rem 0 4rem",
           position: "relative",
           overflow: "hidden",
@@ -117,7 +117,7 @@ export default async function ServicePage({ params }: Props) {
           style={{
             position: "absolute",
             inset: 0,
-            background: "linear-gradient(105deg, rgba(6, 22, 54, 0.88) 0%, rgba(6, 22, 54, 0.7) 55%, rgba(23, 23, 23, 0.35) 100%)",
+            background: "linear-gradient(105deg, rgba(10, 10, 10, 0.88) 0%, rgba(10, 10, 10, 0.7) 55%, rgba(23, 23, 23, 0.35) 100%)",
           }}
         />
         <div className="section-container" style={{ position: "relative", zIndex: 1 }}>

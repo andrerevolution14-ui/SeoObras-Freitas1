@@ -62,7 +62,7 @@ export function AveragePricesGuide() {
               }}
             >
               <thead>
-                <tr style={{ background: "#0A1F45", color: "#ffffff" }}>
+                <tr style={{ background: "#0A0A0A", color: "#ffffff" }}>
                   <th style={{ padding: "1rem 1.25rem", fontSize: "0.8125rem", fontWeight: 800, textTransform: "uppercase", letterSpacing: "0.04em" }}>
                     Tipo de Obra em Aveiro
                   </th>

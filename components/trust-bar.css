@@ -1,4 +1,4 @@
-.gf-stats { background: #0A1F45; border-top: 1px solid rgba(255,255,255,0.1); }
+.gf-stats { background: #0A0A0A; border-top: 1px solid rgba(255,255,255,0.1); }
         .gf-stats-grid {
           display: grid;
           grid-template-columns: repeat(5, minmax(0, 1fr));

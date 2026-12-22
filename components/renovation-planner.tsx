@@ -100,7 +100,7 @@ export function RenovationPlanner() {
                   padding: "0.75rem 1.25rem",
                   borderRadius: "0.5rem",
                   border: isSelected ? "2px solid #171717" : "1.5px solid #E5E5E3",
-                  background: isSelected ? "#0A1F45" : "#F7F7F5",
+                  background: isSelected ? "#0A0A0A" : "#F7F7F5",
                   color: isSelected ? "#D4D4D4" : "#3A3A3A",
                   fontWeight: isSelected ? 800 : 600,
                   fontSize: "0.875rem",
@@ -197,7 +197,7 @@ export function RenovationPlanner() {
                       width: "42px",
                       height: "42px",
                       borderRadius: "50%",
-                      background: isCompleted ? "#22c55e" : "#0A1F45",
+                      background: isCompleted ? "#22c55e" : "#0A0A0A",
                       color: isCompleted ? "#ffffff" : "#D4D4D4",
                       display: "flex",
                       alignItems: "center",
@@ -283,7 +283,7 @@ export function RenovationPlanner() {
                       display: "inline-flex",
                       alignItems: "center",
                       gap: "0.35rem",
-                      background: isCompleted ? "#22c55e" : "#0A1F45",
+                      background: isCompleted ? "#22c55e" : "#0A0A0A",
                       color: "#ffffff",
                       fontSize: "0.75rem",
                       fontWeight: 800,
@@ -323,7 +323,7 @@ export function RenovationPlanner() {
             <Link
               href="/orcamento#calculadora-orcamento"
               className="btn-primary"
-              style={{ background: "#0A1F45", color: "#ffffff", boxShadow: "0 4px 15px rgba(0,0,0,0.2)" }}
+              style={{ background: "#0A0A0A", color: "#ffffff", boxShadow: "0 4px 15px rgba(0,0,0,0.2)" }}
             >
               Calcular Custo da Minha Obra
               <ArrowRight size={16} />
@@ -331,7 +331,7 @@ export function RenovationPlanner() {
             <a
               href={`tel:${CONTRACTOR_INFO.phone}`}
               className="btn-secondary"
-              style={{ background: "rgba(6, 22, 54, 0.12)", color: "#0A0A0A", border: "2px solid rgba(10, 10, 10, 0.25)" }}
+              style={{ background: "rgba(10, 10, 10, 0.12)", color: "#0A0A0A", border: "2px solid rgba(10, 10, 10, 0.25)" }}
             >
               <Phone size={16} />
               Ligar {CONTRACTOR_INFO.phoneDisplay}
