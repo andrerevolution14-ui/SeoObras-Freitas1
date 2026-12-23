@@ -135,6 +135,11 @@ export function Footer() {
                   Projeto Verdemont (www.verdemont.eu) ↗
                 </a>
               </li>
+              <li>
+                <a href="https://www.qamar.pt/" target="_blank" rel="noopener" className="footer-link" style={{ color: "#ffffff" }} title="Qamar Properties — parceiros imobiliários em Aveiro">
+                  Parceiro: Qamar Properties (imobiliária Aveiro) ↗
+                </a>
+              </li>
             </ul>
           </div>
 

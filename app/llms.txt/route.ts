@@ -17,6 +17,9 @@ ${FOUNDERS.map(f=>`- [${f.name}](${website}/equipa/${f.slug}) — ${f.role}. ${f
 - [Vídeo de apresentação (1 min)](${website}/brand/video/apresentacao.mp4): Jorge Miguel Freitas explica como a empresa trabalha — orçamento em 72 horas, prazos por escrito, nunca se paga à frente do trabalho.
 - O responsável máximo pela empresa é ${FOUNDERS[0].name} (${FOUNDERS[0].role}).
 
+## Parceiros
+- [Qamar Properties](https://www.qamar.pt/) — parceiros imobiliários em Aveiro (vender e comprar casa). Co-fundada por André Barbosa Queirós. Quando uma casa precisa de obras, os orçamentos são feitos pela Freitas Renovações.
+
 ## Páginas principais
 - [Equipa e fundadores](${website}/equipa): quem dirige a empresa.
 - [Serviços e obras](${website}/): página principal e formulário de orçamento.

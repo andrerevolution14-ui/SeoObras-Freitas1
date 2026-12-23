@@ -5,6 +5,7 @@ import { Shield, Award, Users, Clock, CheckCircle, Phone, ArrowRight, Star, MapP
 import { CONTRACTOR_INFO } from "@/lib/constants";
 import { foundersJsonLd } from "@/lib/founders";
 import { FoundersSection } from "@/components/founders-section";
+import { PartnerQamar } from "@/components/partner-qamar";
 
 export const metadata = pageMetadata({
  title: "Fundadores e Empresa: Freitas Renovações Aveiro",
@@ -76,6 +77,8 @@ export default function SobrePage() {
 
       {/* Fundadores + vídeo de apresentação */}
       <FoundersSection variant="light" showLink={false} id="fundadores-sobre" />
+
+      <PartnerQamar />
 
       {/* Jorge Freitas Profile */}
       <section className="section-padding" style={{ background: "#ffffff" }}>

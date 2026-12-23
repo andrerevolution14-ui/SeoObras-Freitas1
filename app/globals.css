@@ -1213,3 +1213,27 @@ main > section.section-padding, #faq, .gf-final, .gf-footer {
   content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; pointer-events: none;
   background: linear-gradient(90deg, transparent, rgba(255,255,255,0.16), rgba(230,222,205,0.10), transparent);
 }
+
+/* ── Parceria (Qamar Properties) ─────────────────────────── */
+.gf-partner { padding: 4.5rem 0; }
+.gf-partner.is-light { background: #ffffff; border-top: 1px solid #E5E5E3; }
+.gf-partner-card { display: grid; grid-template-columns: 280px 1fr; gap: 4rem; align-items: center; padding: 2.75rem 3rem; border: 1px solid #E5E5E3; border-radius: 6px;
+  background: linear-gradient(120deg, #ffffff 0%, #F7F7F5 45%, #ffffff 70%, #F2F2F0 100%); position: relative; overflow: hidden; }
+.gf-partner-card::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(112deg, transparent 30%, rgba(255,255,255,0.9) 42%, transparent 54%); opacity: 0.6; }
+.is-dark .gf-partner-card { background: linear-gradient(120deg, #111 0%, #1a1a1a 50%, #0f0f0f 100%); border-color: rgba(255,255,255,0.12); }
+.is-dark .gf-partner-card::before { background: linear-gradient(112deg, transparent 30%, rgba(255,255,255,0.06) 42%, transparent 54%); }
+.gf-partner-brand, .gf-partner-body { position: relative; }
+.gf-partner-eyebrow { font-size: 0.625rem; letter-spacing: 0.22em; text-transform: uppercase; color: #6B6B6B; font-weight: 600; margin: 0 0 1rem; }
+.gf-partner-logo { display: inline-block; }
+.gf-partner-logo img { display: block; width: 228px; height: auto; }
+.gf-partner-title { font-size: clamp(1.25rem, 2vw, 1.625rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; margin: 0 0 0.9rem; color: #0A0A0A; }
+.gf-partner-text { color: #525252; line-height: 1.7; margin: 0 0 1.25rem; max-width: 680px; }
+.gf-partner-text a { color: #0A0A0A; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(10,10,10,0.3); }
+.is-dark .gf-partner-title, .is-dark .gf-partner-text a { color: #fff; }
+.is-dark .gf-partner-text { color: rgba(255,255,255,0.65); }
+@media (max-width: 860px) {
+  .gf-partner { padding: 3rem 0; }
+  .gf-partner-card { grid-template-columns: 1fr; gap: 1.5rem; padding: 1.75rem 1.5rem; }
+  .gf-partner-logo img { width: 190px; }
+}

@@ -32,6 +32,8 @@ export interface Founder {
   longBio: string[];
   responsibilities: string[];
   knowsAbout: string[];
+  /** Outras organizações a que a pessoa está ligada (ligação seguida no perfil). */
+  affiliations?: { name: string; url: string; role: string }[];
 }
 
 const PLACE = "Aveiro, Portugal";
@@ -97,6 +99,9 @@ export const FOUNDERS: Founder[] = [
       "Contratos com clientes e fornecedores",
       "Área financeira, faturação e planos de pagamento",
       "Estratégia, marketing e comunicação",
+    ],
+    affiliations: [
+      { name: "Qamar Properties", url: "https://www.qamar.pt/", role: "Co-fundador · parceiros imobiliários em Aveiro" },
     ],
     knowsAbout: [
       "Gestão de empresas de construção",
@@ -185,6 +190,15 @@ export const founderPersonJsonLd = (f: Founder) => ({
   knowsLanguage: ["pt-PT"],
   nationality: { "@type": "Country", name: "Portugal" },
   colleague: FOUNDERS.filter((o) => o.slug !== f.slug).map((o) => ({ "@id": o.id })),
+  ...(f.affiliations?.length
+    ? {
+        affiliation: f.affiliations.map((a) => ({
+          "@type": "Organization",
+          name: a.name,
+          url: a.url,
+        })),
+      }
+    : {}),
 });
 
 /** Versão curta (referências a partir do schema da organização). */

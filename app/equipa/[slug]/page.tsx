@@ -135,6 +135,16 @@ export default async function FounderProfile({ params }: Props) {
                 ))}
               </ul>
 
+              {f.affiliations?.map((a) => (
+                <p key={a.url} className="gf-profile-p">
+                  {a.role.split(" · ")[0]} da{" "}
+                  <a href={a.url} target="_blank" rel="noopener" style={{ color: "#fff", textDecoration: "underline", textUnderlineOffset: 3 }}>
+                    {a.name}
+                  </a>
+                  , {a.role.split(" · ")[1]} — o parceiro imobiliário da Freitas Renovações para quem vai comprar ou vender casa antes de fazer obras.
+                </p>
+              ))}
+
               <dl className="gf-profile-facts">
                 <div><dt>Empresa</dt><dd>Freitas Renovações · {CONTRACTOR_INFO.legalName}</dd></div>
                 <div><dt>Cargo</dt><dd>{f.role}</dd></div>

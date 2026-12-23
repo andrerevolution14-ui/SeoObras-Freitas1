@@ -18,6 +18,7 @@ import { BRAND_IMAGES } from "@/lib/brand-images";
 import { HeroVideo } from "@/components/hero-video";
 import { GoogleG } from "@/components/google-g";
 import { FoundersSection } from "@/components/founders-section";
+import { PartnerQamar } from "@/components/partner-qamar";
 
 export const metadata = pageMetadata({
  title: "Obras e Remodelações em Aveiro",
@@ -457,6 +458,9 @@ export default function HomePage() {
           <Link href="/capa#inicio" className="btn-primary" style={{marginTop:24}}>Conhecer a Freitas <ArrowUpRight size={17}/></Link>
         </div>
       </section>
+
+      {/* ── PARCERIA IMOBILIÁRIA (Qamar Properties) ─────── */}
+      <PartnerQamar />
 
       {/* ── 11. FAQ ──────────────────────────────────────── */}
       <div style={{ borderTop: "1px solid #E5E5E3" }}>
